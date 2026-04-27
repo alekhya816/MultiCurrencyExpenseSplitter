@@ -1,8 +1,8 @@
- Multi-Currency Expense Splitter 💸
+# Multi-Currency Expense Splitter 💸
 
 A full-stack MERN application for managing shared expenses across multiple currencies. Perfect for roommates, travel groups, or any scenario where people need to split costs and settle up fairly.
 
- 🎯 Features
+## 🎯 Features
 
 - **User Authentication**: Secure registration and login with JWT tokens
 - **Group Management**: Create and manage expense groups
@@ -14,9 +14,9 @@ A full-stack MERN application for managing shared expenses across multiple curre
 - **Dashboard Analytics**: View spending trends and group statistics
 - **Responsive UI**: Built with React and Tailwind CSS for all devices
 
- 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
- Backend
+### Backend
 - **Node.js** with Express.js - RESTful API server
 - **MongoDB** - NoSQL database
 - **Mongoose** - ODM for MongoDB
@@ -35,7 +35,7 @@ A full-stack MERN application for managing shared expenses across multiple curre
 - **React Hot Toast** - Toast notifications
 - **React Icons** - Icon library
 
- 📋 Project Structure
+## 📋 Project Structure
 
 ```
 multi_currency_expense_splitter_final/
@@ -89,15 +89,15 @@ multi_currency_expense_splitter_final/
 └── package.json                # Root package.json
 ```
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-Prerequisites
+### Prerequisites
 
 - Node.js (v16 or higher)
 - npm or yarn
 - MongoDB (local or Atlas)
 
- Installation
+### Installation
 
 1. **Clone the repository**
    ```bash
